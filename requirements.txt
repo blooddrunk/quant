@@ -1,5 +1,5 @@
 # 基础工具
-pandas==2.2.2
+pandas==2.3
 numpy==1.26.4
 matplotlib==3.9.2
 zhplot==1.0.0
