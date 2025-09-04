@@ -28,7 +28,7 @@ if df.empty:
 df["MA20"] = df["Close"].rolling(window=20).mean()
 
 # 保存数据到 JSON 文件
-df.to_json("week3_data.json", orient="records", date_format="iso")
+df.to_json("week3_data.json", orient="split", date_format="iso")
 
 # 绘图
 plt.figure(figsize=(12, 6))
